@@ -140,7 +140,6 @@ Key preparation activities included:
 | Unique Customers | 20,652 |
 | Unique Products | 118 |
 
-[View Data Cleaning Documentation]([02_Data_Cleaning/)](https://github.com/ViplavInsights/DataCo-Supply-Chain-Analytics/tree/main/Data_Cleaning)
 
 ---
 
@@ -181,7 +180,6 @@ The cleaned dataset was imported into PostgreSQL for structured business analysi
 | v_category_kpis | Product category performance |
 | v_region_kpis | Regional business performance |
 
-[View PostgreSQL Analysis](03_SQL/)
 
 ---
 
@@ -213,10 +211,6 @@ A star schema was implemented to support consistent KPI calculations and interac
 - Dynamic DAX measures
 
 ### Star Schema
-
-![Power BI Star Schema](05_Dashboard_Screenshots/04_Star_Schema.png)
-
-[View Power BI Documentation](04_Power_BI/)
 
 ---
 
@@ -263,7 +257,6 @@ The Power BI report consists of three interactive dashboard pages designed to ad
 
 ### Page 1 – Executive Overview & Business Performance
 
-![Executive Overview](05_Dashboard_Screenshots/01_Executive_Overview.png)
 
 #### Objective
 
@@ -288,8 +281,6 @@ Provide a consolidated view of financial and commercial business performance.
 ---
 
 ### Page 2 – Supply Chain & Delivery Performance
-
-![Supply Chain and Delivery](05_Dashboard_Screenshots/02_Supply_Chain_Delivery.png)
 
 #### Objective
 
@@ -322,8 +313,6 @@ Evaluate shipping efficiency, schedule adherence and regional operational risk.
 ---
 
 ### Page 3 – Product, Customer & Profitability Analytics
-
-![Product Customer and Profitability](05_Dashboard_Screenshots/03_Product_Profitability.png)
 
 #### Objective
 
@@ -426,8 +415,6 @@ Profit margins varied across discount bands. The relationship between discount d
 | Discount Strategy | Evaluate discount effectiveness within comparable product groups. |
 | Performance Monitoring | Track delivery, cancellation and profitability KPIs regularly. |
 
-[View Business Insights and KPI Validation](06_Business_Insights/)
-
 ---
 
 ## 15. KPI Calculation Methodology
@@ -462,7 +449,7 @@ DataCo-Supply-Chain-Analytics/
 ├── 05_Dashboard_Screenshots/
 ├── 06_Business_Insights/
 ├── README.md
-└── .gitignore
+
 ```
 
 ---
