@@ -3,25 +3,19 @@
 An end-to-end data analytics project focused on evaluating business performance, shipping efficiency, customer purchasing behaviour, product profitability and operational risk using Excel, PostgreSQL and Power BI.
 
 ---
-## Interactive Power BI Dashboard
+## 📊 Interactive Power BI Dashboard
 
-[![View Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzBlN2YwMDUtOTVkMC00YWU0LWJjMTEtMmJhNGU3NWQwYTU5IiwidCI6ImY5MmNiY2RkLWJhMjYtNDdlNC1iMDc0LWNhNGQ4OGIwYjMxYyJ9)
+[▶️ View Live Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzBlN2YwMDUtOTVkMC00YWU0LWJjMTEtMmJhNGU3NWQwYTU5IiwidCI6ImY5MmNiY2RkLWJhMjYtNDdlNC1iMDc0LWNhNGQ4OGIwYjMxYyJ9)
 
-Explore the interactive three-page Power BI report featuring
-dynamic KPI calculations, geographical analysis, shipping
-performance and profitability insights.
-
-### Dashboard Pages
+Explore the interactive three-page Power BI report
+covering business performance, shipping efficiency,
+customer behaviour and profitability.
 
 - Executive Overview & Business Performance
 - Supply Chain & Delivery Performance
 - Product, Customer & Profitability Analytics
 
-**Features:** Interactive slicers, dynamic KPIs, cross-filtering,
-conditional formatting and regional risk benchmarking.
-
-No Power BI installation or Microsoft sign-in is required.
-
+---
 ---
 
 ## 1. Project Overview
