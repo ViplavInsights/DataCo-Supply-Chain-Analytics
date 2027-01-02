@@ -140,7 +140,7 @@ Key preparation activities included:
 | Unique Customers | 20,652 |
 | Unique Products | 118 |
 
-[View Data Cleaning Documentation](02_Data_Cleaning/)
+[View Data Cleaning Documentation]([02_Data_Cleaning/)](https://github.com/ViplavInsights/DataCo-Supply-Chain-Analytics/tree/main/Data_Cleaning)
 
 ---
 
